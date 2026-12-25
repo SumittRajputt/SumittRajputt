@@ -63,7 +63,7 @@ Currently pursuing postgraduate studies in Artificial Intelligence and Machine L
 
 | Project | Description | Technologies |
 | --- | --- | --- |
-| [AI Knowledge Assistant](https://github.com/SumittRajputt/Infosys-AI-Knowledge-Assistant-Enterprise-GPT) | AI-powered enterprise knowledge assistant | Generative AI, RAG, TypeScript |
+| [AI Knowledge Assistant](https://github.com/SumittRajputt/Infosys-AI-Knowledge-Assistant-Enterprise-GPT) | Collaborative enterprise knowledge assistant; backend team contribution | Python, FastAPI, Gemini, RAG |
 | [Credit Risk Analysis](https://github.com/SumittRajputt/credit-risk-sql-project) | Customer credit risk and transaction behavior analysis | SQL, Data Analytics |
 | [Amazon Prime Analysis](https://github.com/SumittRajputt/amazon-prime-analysis) | Exploratory analysis of streaming content | Python, Pandas |
 | [Amazon Prime Dashboard](https://github.com/SumittRajputt/amazon-prime-dashboard) | Business intelligence dashboard for content analysis | Power BI |
@@ -74,6 +74,8 @@ Currently pursuing postgraduate studies in Artificial Intelligence and Machine L
 ## Real-World Product Development
 
 Built and launched myDigiBills, a business management SaaS platform supporting retail and study library operations.
+
+Previously reported portfolio milestones (December 2026; not live statistics):
 
 - 6 active retailers
 - 2 active study libraries
