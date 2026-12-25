@@ -1,10 +1,12 @@
 # Hi, I'm Sumit Kumar 👋
 
-### Building Intelligent Solutions Through Technology and Data
+### AI & ML Postgraduate Student | Software Developer | Data Analyst
 
-I am a product builder and technology enthusiast with hands-on experience in data analytics, full-stack software development and business problem-solving.
+I build practical software products and data-driven solutions, combining applied AI, full-stack development and business analytics.
 
-Currently pursuing postgraduate studies in Artificial Intelligence and Machine Learning, with a focus on building practical, scalable and data-driven solutions.
+My experience includes developing a live SaaS platform, contributing as part of the backend team to a collaborative enterprise RAG application, and building analytical projects using Python, SQL and Power BI.
+
+Currently pursuing postgraduate studies in Artificial Intelligence and Machine Learning.
 
 ---
 
@@ -64,8 +66,8 @@ Currently pursuing postgraduate studies in Artificial Intelligence and Machine L
 | Project | Description | Technologies |
 | --- | --- | --- |
 | [AI Knowledge Assistant](https://github.com/SumittRajputt/Infosys-AI-Knowledge-Assistant-Enterprise-GPT) | Collaborative enterprise knowledge assistant; backend team contribution | Python, FastAPI, Gemini, RAG |
-| [Credit Risk Analysis](https://github.com/SumittRajputt/credit-risk-sql-project) | Customer credit risk and transaction behavior analysis | SQL, Data Analytics |
 | [Amazon Prime Analysis](https://github.com/SumittRajputt/amazon-prime-analysis) | Exploratory analysis of streaming content | Python, Pandas |
+| [Credit Risk Analysis](https://github.com/SumittRajputt/credit-risk-sql-project) | Exploratory credit-score and transaction analysis using synthetic data | PostgreSQL, SQL |
 | [Amazon Prime Dashboard](https://github.com/SumittRajputt/amazon-prime-dashboard) | Business intelligence dashboard for content analysis | Power BI |
 | [myDigiBills](https://mydigibills.com) | Live SaaS platform for retail and study library management | React, FastAPI, PostgreSQL |
 
@@ -100,6 +102,7 @@ The platform's source code is private.
 
 ## Connect With Me
 
+- [LinkedIn](https://www.linkedin.com/in/sumit-kumar-product)
 - [GitHub](https://github.com/SumittRajputt)
 - [Professional Resume](https://github.com/SumittRajputt/Sumit-Kumar-Resume)
 - [myDigiBills](https://mydigibills.com)
